@@ -484,7 +484,6 @@ Implemented a manual Gradient Descent algorithm for the Student Performance AI p
 - R² Score: 0.9994
 
 **Key Takeaway:**
-
 Learned how to measure prediction errors and evaluate the performance of a machine learning regression model.
 
 ### Day 19: Introduction to Streamlit – Building the First UI
@@ -541,3 +540,26 @@ Successfully created the first working UI for Student Performance AI.
 **Note:** The current model uses Study Hours as its prediction feature. Attendance is collected and displayed but is not yet used by the model.
 
 **Day 20 Status:** Successfully connected the dashboard with the ML model!
+
+## Day 21: Improving Student Performance AI Dashboard UI/UX
+
+**Today's Goal:** Improve the dashboard layout and user experience using Streamlit.
+
+### What I Learned
+- Creating layouts using `st.columns()`.
+- Adding headings using `st.header()`.
+- Displaying descriptions using `st.caption()`.
+- Separating sections using `st.divider()`.
+- Highlighting important values using `st.metric()`.
+- Creating a sidebar using `st.sidebar`.
+
+### Improvements Made
+- Arranged Study Hours and Attendance inputs side by side.
+- Added a professional dashboard heading and description.
+- Improved the prediction result section.
+- Displayed prediction metrics in separate columns.
+- Added a sidebar with project information.
+- Improved the overall dashboard organization.
+
+### Day 21 Status
+Successfully improved the Student Performance AI dashboard UI/UX.
