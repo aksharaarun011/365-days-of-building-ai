@@ -1,4 +1,6 @@
 import streamlit as st
+import pandas as pd
+from model import model
 
 #Page configuration
 st.set_page_config(
@@ -36,8 +38,18 @@ attendence= st.number_input(
 st.write("Attendence:",attendence,"%")
 
 #button
-if st.button("Submit Student Details"):
-    st.success("Student details submitted successfully!")
+if st.button("Predict Marks"):
+    new_student = pd.DataFrame({
+        "Study_Hours":[study_hours]
+    })
 
-    st.write("Study Hours:",study_hours)
-    st.write("Attendence:",attendence,"%")
+    prediction= model.predict(new_student)
+    st.success("Prediction Completed!")
+
+    st.metric(
+        "Predicted Marks",
+        f"{prediction[0]:.2f}"
+    )
+
+    st.write("Study HOurrs:",study_hours)
+    st.write("Attendance:",attendence,"%")

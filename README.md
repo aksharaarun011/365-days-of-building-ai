@@ -515,3 +515,29 @@ Learned how to transform a Python program into an interactive web application us
 **Project Progress:**
 
 Successfully created the first working UI for Student Performance AI.
+
+## Day 20: Connecting the Streamlit UI with the ML Model
+
+**Today's Goal:** Connect the Student Performance AI dashboard to the trained Linear Regression model.
+
+### What I Learned
+- Importing a trained ML model using Python.
+- Creating a Pandas DataFrame from user input.
+- Using `model.predict()` to generate predictions.
+- Displaying predictions using Streamlit's `st.metric()`.
+- Connecting the frontend UI with the machine learning model.
+
+### Implementation
+- Updated `app.py` to import the trained model from `model.py`.
+- Collected study hours through the Streamlit interface.
+- Passed student input to the trained model.
+- Displayed predicted marks on the dashboard.
+
+### Result
+- Input Study Hours: 7
+- Attendance: 75%
+- Predicted Marks: 69.18
+
+**Note:** The current model uses Study Hours as its prediction feature. Attendance is collected and displayed but is not yet used by the model.
+
+**Day 20 Status:** Successfully connected the dashboard with the ML model!
