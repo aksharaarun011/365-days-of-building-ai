@@ -563,3 +563,31 @@ Successfully created the first working UI for Student Performance AI.
 
 ### Day 21 Status
 Successfully improved the Student Performance AI dashboard UI/UX.
+
+
+## Day 22 – Improving the Student Performance AI Dashboard
+
+Today, I focused on improving the user interface and data visualization of my Student Performance AI project using Streamlit.
+
+### What I implemented
+- Updated the Streamlit page configuration with a wide layout.
+- Organized student input fields inside a bordered container.
+- Improved the AI prediction section with a cleaner layout.
+- Added a full-width prediction button.
+- Created a scatter plot to visualize the relationship between study hours and marks.
+- Displayed the current AI prediction as a separate point on the chart.
+- Added labels and explanations to distinguish actual sample data from AI predictions.
+
+### Concepts learned
+- Streamlit containers and layout management.
+- `st.scatter_chart()` for data visualization.
+- Using Pandas DataFrames to prepare chart data.
+- Combining DataFrames using `pd.concat()`.
+- Visualizing model predictions alongside sample data.
+
+### Project progress
+The Student Performance AI dashboard now provides a more organized interface, allows users to enter student details, generates marks predictions, and visualizes the relationship between study hours and marks.
+
+**Technologies used:** Python, Pandas, Scikit-learn, Streamlit, Matplotlib.
+
+**Note:** The current model uses study hours as its input feature. Attendance is collected and displayed in the interface but is not yet used by the prediction model.
