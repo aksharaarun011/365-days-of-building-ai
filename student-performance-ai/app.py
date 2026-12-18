@@ -93,6 +93,12 @@ with st.container(border=True):
                 f"{prediction[0]:.2f}"
             )
 
+        with col1:
+            st.progress(
+            min(max(float(prediction[0]) / 100, 0.0), 1.0)
+             )
+            st.caption("Predicted marks out of 100")
+
         with col2:
             st.metric(
                 "Study Hours",
@@ -101,6 +107,18 @@ with st.container(border=True):
 
         st.caption(
             "Prediction generated using Linear Regression."
+        )
+
+        st.info(
+            f"Based on {study_hours:.1f} study hours, "
+            f"the model predicts approximately "
+            f"{prediction[0]:.2f} marks."
+        )
+
+        st.caption(
+            "Note: This is an estimated prediction, not a guaranteed result. "
+            "The current model uses study hours only. "
+            "Attendance is not included in the prediction."
         )
 
         st.divider()

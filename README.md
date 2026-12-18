@@ -591,3 +591,26 @@ The Student Performance AI dashboard now provides a more organized interface, al
 **Technologies used:** Python, Pandas, Scikit-learn, Streamlit, Matplotlib.
 
 **Note:** The current model uses study hours as its input feature. Attendance is collected and displayed in the interface but is not yet used by the prediction model.
+
+
+## Day 23 – Prediction Insights and Responsible AI
+
+Today, I improved the Student Performance AI dashboard by making model predictions easier to understand.
+
+### What I implemented
+- Added a progress bar to visualize predicted marks out of 100.
+- Displayed a dynamic explanation based on the student's study hours.
+- Added a model limitation notice to explain that predictions are estimates.
+- Clarified that attendance is collected by the dashboard but is not currently used by the prediction model.
+- Tested the dashboard using different study-hour inputs.
+
+### Concepts learned
+- Streamlit progress bars using `st.progress()`.
+- Python conditional and value-handling concepts.
+- Dynamic text using Python f-strings.
+- Communicating AI predictions clearly.
+- Responsible AI and model transparency.
+
+
+### Key learning
+An AI application should not only generate predictions but also explain what those predictions mean and communicate its limitations to users.
